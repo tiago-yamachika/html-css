@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-bt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mídias dinâmicas</title>
+</head>
+<body>
+    <h1>Imagem dinâmica</h1>
+    <p>Tente abrir o site em vários dispositivos diferentes ou tente aumentar e diminuir o tamanho do navegador.</p>
+    <picture>
+        <source media="(max-width:520px )" srcset="imagens/kyrie-300.png" type="image/png">
+        <source media="(max-width:1020px )" srcset="imagens/kyrie-500.png" type="image/png">
+        <img src="imagens/kyrie-1000.png" alt="imagem flexível">
+    </picture>
+
+    <h1>Reproduzindo áudio</h1>
+    <p>Vamos aprender a reproduzir áudio em HTML5.</p>
+    <audio preload="autoplay" controls autoplay>
+        <source src="midia/what_is_real.mp3" type="audio/mpeg">
+        <source src="midia/what_is_real.ogg" type="audio/ogg">
+        <source src="midia/what_is_real.wav" type="audio/wav">
+        <p>Seu navegador não é compatível com o formato de áudio. <a href="midia/what_is_real.mp3">Clique aqui</a> para baixar o arquivo</p>
+    </audio>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grouping Tags</title>
+    <style>
+        body{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            background-color: rgb(171, 192, 233);
+            margin: 0;
+        }
+        h1{
+            background-color: rgba(52, 21, 110, 0.555);
+            padding: 5px;
+            border-radius: 5px;
+            text-align: center;
+            color: aliceblue;
+            margin-left: 5px;
+            margin-right: 5px;
+        }
+
+        nav{
+            background-color: brown;
+            padding: 15px;
+            margin-left: 5px;
+            margin-right: 5px;
+            box-shadow: 2px 2px 8px 2px rgba(0, 0, 0, 0.486);
+        }
+
+        a{
+            text-decoration: none;
+            margin-right: 60px;
+            color: white;
+        }
+
+        a:hover{
+            text-decoration: underline;
+        }
+
+        main{
+            background-color: rgb(252, 251, 251);
+            margin: 5px;
+            border-radius: 5px 0px;
+            padding: 5px;
+            box-shadow: 3px 3px 4px 0px rgba(0, 0, 0, 0.479);
+        }
+
+        article >p {
+            text-align: justify;
+            margin: 3px;
+        }
+
+        article > aside {
+            background-color: black;
+            color: aliceblue;
+        }
+
+        footer{
+            background-color: rgb(11, 11, 65);
+            color: aliceblue;
+            padding: 2px;
+            text-align: center;
+            margin: 0px;
+        }
+
+        footer > p{
+            margin: 0px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Trabalhando com Grouping Tags</h1>
+        <nav>
+            <a href="#">Pág principal</a>
+            <a href="#">Destaques</a>
+            <a href="#" class="compra">Carrinho</a>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <article>
+                <h2>Notícias da semana</h2>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Similique beatae assumenda quam quo nihil, veritatis, veniam reiciendis magnam mollitia aliquid sapiente asperiores impedit esse recusandae enim totam. Aut, mollitia at! Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis architecto incidunt doloribus, dicta aspernatur odio quod reprehenderit! Labore obcaecati tenetur omnis beatae quod rem, perferendis suscipit, repudiandae doloribus optio dicta! Lorem ipsum, dolor sit amet consectetur adipisicing elit. Optio unde, velit ratione recusandae exercitationem quas maxime voluptatibus minus tenetur placeat, modi mollitia corrupti sequi reprehenderit sunt sit praesentium officiis sed.</p>
+                <aside>Escrito por Michael Jordan</aside>
+            </article>
+        </section>
+    </main>
+    <footer>
+        <p>Desenvolvido por YamaTech</p>
+    </footer>
+</body>
+</html>

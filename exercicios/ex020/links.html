@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo elementos</title>
+    <style>
+        body{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        a{
+            text-decoration: none;
+            font-weight: bold;
+            color: darkgreen;
+        }
+
+        a::before{
+            content: "\2713";
+        }
+        
+        a.instagram::after{
+            content: "\1F4F7";
+        }
+        a.artstation::after{
+            content: "\1F468" "\200D" "\1F3A8";
+        }
+        a.youtube::after{
+            content: "\1F4F9";
+        }
+
+        a:visited{
+            color: lightgreen;
+        }
+        a:hover{
+            text-decoration: underline;
+            color: blueviolet;
+        }
+
+        .especial{
+            background-color: rgba(70, 168, 224, 0.61);
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Meus links</h1>
+    <ul>
+    <li style="list-style-type: none; padding: 0; margin: 0;"><a class="instagram" href="https://www.instagram.com/hiroyuki_arte" target="_blank">Meu instagram</a></li>
+    <li style="list-style-type: none; padding: 0; margin: 0;"><a class="artstation especial" href="https://www.artstation.com/thyamachika" target="_blank">Meu artstation</a></li>
+    <li style="list-style-type: none; padding: 0; margin: 0;"><a class="youtube" href="https://www.youtube.com/@thyamachika" target="_blank">Meu canal do YouTube</a></li>
+    </ul>
+</body>
+</html>

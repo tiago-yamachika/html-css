@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fontes Exernas</title>
+    <style>
+        *{
+            min-height: 100%;
+        }
+        @font-face {
+            font-family: 'Osaka';
+            src: url(osaka-re.ttf) format(truetype);
+            font-weight: normal;
+            font-style: normal;
+        }
+        @font-face {
+            font-family: 'Apple';
+            src: url('AppleGaramond.ttf') format(truetype);
+            font-weight: normal;
+            font-style: normal;
+        }
+        body{
+            font-family: 'Apple', serif;
+            font-weight: normal;
+            font-size: 3em;
+            text-align: justify;
+            background-image: linear-gradient(#4C6663, #80CFA9, #A7E2E3);
+            background-attachment: fixed;
+        }
+        h1{
+            font-family: 'Osaka', sans-serif;
+            font-weight: normal;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Encontrando fontes externas</h1>
+    <p>No site <a href="https://www.dafont.com/pt/" target="_blank" rel="external">dafont.com</a> é possível encontrar uma variedade de fontes para baixar. No entanto, se faz necessário verificar cada fonte, pois algumas não permites acentuação, ou caracteres especiais. No nosso caso, construímos sites em pt-br, por isso, as fontes que usamos devem permitir essas acentuações.</p>
+</body>
+</html>

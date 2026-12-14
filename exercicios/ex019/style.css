@@ -1,0 +1,52 @@
+@charset "UTF-8";
+
+/*
+id em HTML é # em CSS
+class em HTML é . em CSS
+*/
+
+@font-face {
+    font-family: Osaka;
+    src: url(osaka-re.ttf) format(truetype);
+}
+
+body{
+    background-color: rgb(176, 224, 252);
+}
+h1{
+    color: rgb(9, 85, 129);
+}
+
+#principal{
+    background-color: rgb(6, 29, 80);
+    color: aliceblue;
+    text-align: center;
+    font-size: 4em;
+    font-family: Osaka;
+}
+
+h2{
+    color: rgb(6, 29, 80);
+}
+
+.titulo{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: #2E4057;
+    color: #F18F01;
+    text-align: right;
+}
+
+.sub-titulo{
+    font-weight: 900;
+    font-style: italic;
+}
+
+.basico{
+    color: #FB4D3D;
+}
+.intermediario{
+    color: #E40066;
+}
+.avancado{
+    color: #121619;
+}

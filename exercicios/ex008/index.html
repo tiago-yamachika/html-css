@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formatação de Textos</title>
+    <style>
+        mark{
+            background-color: aqua;
+        }
+    </style>
+</head>
+<body>
+    <h1>Principais formatações</h1>
+    <h2>Negrito / Destaque</h2>
+    <p>Nesta frase, temos o <b>termo em negrito</b> usando a tag &lt;b&gt; não semântica.</p>
+    <p>Já nesta frase, o <strong>termo em destaque</strong> foi feito com a tag &lt;strong&gt; (semântica).</p>
+    <h2>Itálico / Ênfase</h2>
+        <p>Nesta frase, temos o <i>termo em itálico</i>, com a tag &lt;i&gt; não semântica.</p>
+        <p>Já aqui, temos o <em>termo em ênfase</em>, utilizando a tag &lt;EM&gt; semântica.</p>
+    <h2>Texto marcado</h2>
+    <p>Neste parágrafo, temos <mark>esse texto marcado</mark> com a tag MARK. A cor padrão é amarelo.</p>
+    <p>Para mudar a cor, <mark style="background-color: rgb(14, 219, 255);">você coloca o parâmetro style dentro da tag</mark> e escolhe a cor.</p>
+    <p>Para mudar a cor de todas as marcações ao mesmo tempo, no head, adicione style -> mark -> e mude o parâmetro background-color.</p>
+    <h2>Texto GRANDE e pequeno</h2>
+    <p>Aqui vamos exemplificar um texto grande e um pequeno. <big>No texto grande</big>, marcamos com a tag BIG, mas ela caiu em desuso. Já a tag SMALL ainda é válida e deixa o <small>texto assim.</small></p>
+    <h2>Texto deletado e inserido</h2>
+    <p>Texto deletado é aquele que você consegue ver que está lá, mas ele fica todo riscado.<del>Como nesse exemplo.</del></p>
+    <p>Já o texto inserido, fica sublinhado, <ins>dessa maneira.</ins></p>
+    <p>O mesmo efeito visual é obtido com a tag U, <u>mas ela é não semântica.</u></p>
+    <h2>Texto sobrescrito e subscrito</h2>
+    <p>Sobrescrito é, por exemplo, uma fórmula matemática: x<sup>20</sup> + 2</p>
+    <p>Já o subscrito pode ser visto na fórmula da água, por exemplo: H<sub>2</sub>O.</p>
+</body>
+</html>
