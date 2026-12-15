@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamanho de Imagens</title>
+    <style>
+        body{
+            height: 100vh;
+            background-color: rgb(59, 68, 77);
+            background-image: url('imagens/clay_render_close.png');
+            background-repeat: repeat-y;
+            background-size: cover;
+            background-position: center center;
+        }
+
+        main{
+            width: 500px;
+            background-color: rgb(255, 255, 255);
+            padding: 8px;
+            border: 1px solid blue;
+            border-radius: 15px;
+            margin:auto;
+
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>Mudando o tamanho da imagem</h1>
+        <p>Algumas propriedades que podem influenciar o posicionamento da imagem:</p>
+        <ul>
+            <li>'Height' da box onde está a imagem - se colocar em 100vh, a caixa se adapta à tela, mas pode limitar o que será mostrado, pois a imagem não passará desse tamanho. Caso haja mais conteúdo do que a imagem 'cobre', o que será mostrado é a cor do 'background-color'</li>
+            <li>Já no 'background-size', você pode configurar diferentes medidas. Pode determinar o tamanho da imagem em pixels, por exemplo. No nosso estudo, mexemos com 'contain' e 'cover'. 'Contain' até vai exibir a imagem aproveitando melhor o tamanho da viewport, mas alterando o tamnho da tela, a imagem também sofrerá alterações, e ficará sob influência da propriedade 'background-position'.</li>
+            <li>Ainda em 'background-size', a melhor opção nesse exercício foi 'cover'. Essa opção faz a imagem cobrir a área toda, sem deformação quando alteramos o tamanho da tela. Contudo, ainda temos o problema de caso a box do conteúdo seja maior que a imagem no eixo y, nossa interface para de mostrar a imagem nesse eixo. Se colocarmos 'repeat y', teremos a repetição da imagem cobrindo o fundo, mas nem sempre é o que queremos.</li>
+        </ul>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio ipsum sed in accusamus animi tempora unde saepe aliquid? Earum accusamus id, voluptates quia rerum sint odio similique quam magnam incidunt? Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod assumenda, aut laboriosam iusto, vero quam minima rem impedit earum enim voluptatum magnam suscipit vel reprehenderit tempore accusantium quia porro eveniet?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio ipsum sed in accusamus animi tempora unde saepe aliquid? Earum accusamus id, voluptates quia rerum sint odio similique quam magnam incidunt? Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod assumenda, aut laboriosam iusto, vero quam minima rem impedit earum enim voluptatum magnam suscipit vel reprehenderit tempore accusantium quia porro eveniet?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio ipsum sed in accusamus animi tempora unde saepe aliquid? Earum accusamus id, voluptates quia rerum sint odio similique quam magnam incidunt? Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod assumenda, aut laboriosam iusto, vero quam minima rem impedit earum enim voluptatum magnam suscipit vel reprehenderit tempore accusantium quia porro eveniet?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio ipsum sed in accusamus animi tempora unde saepe aliquid? Earum accusamus id, voluptates quia rerum sint odio similique quam magnam incidunt? Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod assumenda, aut laboriosam iusto, vero quam minima rem impedit earum enim voluptatum magnam suscipit vel reprehenderit tempore accusantium quia porro eveniet?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio ipsum sed in accusamus animi tempora unde saepe aliquid? Earum accusamus id, voluptates quia rerum sint odio similique quam magnam incidunt? Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod assumenda, aut laboriosam iusto, vero quam minima rem impedit earum enim voluptatum magnam suscipit vel reprehenderit tempore accusantium quia porro eveniet?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio ipsum sed in accusamus animi tempora unde saepe aliquid? Earum accusamus id, voluptates quia rerum sint odio similique quam magnam incidunt? Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod assumenda, aut laboriosam iusto, vero quam minima rem impedit earum enim voluptatum magnam suscipit vel reprehenderit tempore accusantium quia porro eveniet?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio ipsum sed in accusamus animi tempora unde saepe aliquid? Earum accusamus id, voluptates quia rerum sint odio similique quam magnam incidunt? Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod assumenda, aut laboriosam iusto, vero quam minima rem impedit earum enim voluptatum magnam suscipit vel reprehenderit tempore accusantium quia porro eveniet?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio ipsum sed in accusamus animi tempora unde saepe aliquid? Earum accusamus id, voluptates quia rerum sint odio similique quam magnam incidunt? Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod assumenda, aut laboriosam iusto, vero quam minima rem impedit earum enim voluptatum magnam suscipit vel reprehenderit tempore accusantium quia porro eveniet?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio ipsum sed in accusamus animi tempora unde saepe aliquid? Earum accusamus id, voluptates quia rerum sint odio similique quam magnam incidunt? Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod assumenda, aut laboriosam iusto, vero quam minima rem impedit earum enim voluptatum magnam suscipit vel reprehenderit tempore accusantium quia porro eveniet?</p>
+    </main>
+</body>
+</html>
