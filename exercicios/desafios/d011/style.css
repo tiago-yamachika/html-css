@@ -7,22 +7,30 @@
     padding: 0px;
 }
 
+:root{
+    --fonte1: Verdana, Geneva, Tahoma, sans-serif;
+    --fonte2: "Passion One", sans-serif;
+    --fonte3: "Sriracha", cursive;
+    
+}
+
 html, body{
     min-height: 100vh;
     background-color: darkgray;
+    font-family: var(--fonte1);
 }
 
 header{
     background-color: black;
     color: white;
-    font-family: "Passion One", sans-serif;
+    font-family: var(--fonte2)
     padding: 20px;
     text-align: center;
 }
 
 header h1{
     padding: 50px;
-    font-size: 4em;
+    font-size: 8vw;
     font-variant: small-caps;
 }
 
@@ -30,13 +38,13 @@ header p{
     padding-bottom: 20px;
 }
 
-header > p> a{
+header a, footer a{
     color: white;
     text-decoration: none;
     font-weight: bolder;
 }
 
-header > p > a:hover{
+header a:hover, footer a:hover{
     text-decoration: underline;
 }
 
@@ -45,6 +53,12 @@ section{
     padding-bottom: 10vh;
     line-height: 2em;
     padding-left: 30px;
+    font-family: var(--fonte3);
+    font-size: 3.5vw;
+}
+
+section p {
+    padding-bottom: 2em;
 }
 
 section.normal{
@@ -54,17 +68,35 @@ section.normal{
 section.imagem{
     background-color: rgb(48, 48, 48);
     color: white;
+    box-shadow: inset 3px 3px 10px rgba(0, 0, 0, 0.516);
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-position: right center;
 }
 
 section.imagem > p{
-    background-color: rgba(0, 0, 0, 0.253);
-    width: 400px;
+    display: inline-block;
+    background-color: rgba(0, 0, 0, 0.452);
+    padding: 10px;
+}
+
+section#img01{
+    background-image: url('imagens/background001.jpg');
+}
+
+section#img02{
+    background-image: url('imagens/background002.jpg');
+}
+
+section#img02 p{
+    text-shadow: 1px 1px 0px black;
 }
 
 footer{
     background-color: black;
     color: white;
-    font-size: 0.5em;
+    font-size: 1em;
     text-align: center;
     padding: 10px;
 }
