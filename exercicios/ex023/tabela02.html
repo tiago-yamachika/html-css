@@ -8,6 +8,13 @@
         table{
             border-collapse: collapse;
             width: 400px;
+            position: relative;
+        }
+
+        thead tr th{
+            position: sticky;
+            top: 0;
+            background-color: gray;
         }
 
         th, td{
@@ -19,6 +26,15 @@
             background-color: gray;
             color: white;
         }
+
+        tbody tr:nth-child(even){
+            background-color: papayawhip;
+        }
+
+        tbody tr:nth-child(odd){
+            background-color: steelblue;
+        }
+
         .numero{
             text-align: right;
         }
@@ -41,8 +57,8 @@
             TR TH TD-->
     <table>
         <thead>
-            <th>ESTADO</th>
-            <th>POPULAÇÃO</th>
+            <th scope="col">ESTADO</th>
+            <th scope="col">POPULAÇÃO</th>
         </thead>
         <tbody>
             <tr>
@@ -156,10 +172,19 @@
         </tbody>
         <tfoot>
             <tr>
-                <th>TOTAL</th>
+                <th scope="row">TOTAL</th>
                 <td class="numero"><strong>214 211 951</strong></td>
             </tr>
         </tfoot>
     </table>
+
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolorem voluptatem ex quod sed corrupti deleniti, sint, fuga asperiores illum animi commodi modi vel cum accusamus hic est obcaecati repudiandae nisi. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sunt quae debitis illo nihil sapiente unde asperiores totam natus delectus. Doloremque aliquam ratione, impedit expedita sit beatae veniam earum quasi odio. Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit magni dicta alias consectetur quam, veniam quae autem ad animi aperiam? Assumenda repellat eius fugiat alias tenetur. Dolorum quis ducimus incidunt! Lorem ipsum dolor sit amet consectetur, adipisicing elit. Facere fugit nihil placeat earum voluptatem molestiae corporis repellat necessitatibus aspernatur cupiditate non nostrum expedita nisi, pariatur eius quasi. Maxime, veniam est.</p>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolorem voluptatem ex quod sed corrupti deleniti, sint, fuga asperiores illum animi commodi modi vel cum accusamus hic est obcaecati repudiandae nisi. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sunt quae debitis illo nihil sapiente unde asperiores totam natus delectus. Doloremque aliquam ratione, impedit expedita sit beatae veniam earum quasi odio. Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit magni dicta alias consectetur quam, veniam quae autem ad animi aperiam? Assumenda repellat eius fugiat alias tenetur. Dolorum quis ducimus incidunt! Lorem ipsum dolor sit amet consectetur, adipisicing elit. Facere fugit nihil placeat earum voluptatem molestiae corporis repellat necessitatibus aspernatur cupiditate non nostrum expedita nisi, pariatur eius quasi. Maxime, veniam est.</p>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolorem voluptatem ex quod sed corrupti deleniti, sint, fuga asperiores illum animi commodi modi vel cum accusamus hic est obcaecati repudiandae nisi. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sunt quae debitis illo nihil sapiente unde asperiores totam natus delectus. Doloremque aliquam ratione, impedit expedita sit beatae veniam earum quasi odio. Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit magni dicta alias consectetur quam, veniam quae autem ad animi aperiam? Assumenda repellat eius fugiat alias tenetur. Dolorum quis ducimus incidunt! Lorem ipsum dolor sit amet consectetur, adipisicing elit. Facere fugit nihil placeat earum voluptatem molestiae corporis repellat necessitatibus aspernatur cupiditate non nostrum expedita nisi, pariatur eius quasi. Maxime, veniam est.</p>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolorem voluptatem ex quod sed corrupti deleniti, sint, fuga asperiores illum animi commodi modi vel cum accusamus hic est obcaecati repudiandae nisi. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sunt quae debitis illo nihil sapiente unde asperiores totam natus delectus. Doloremque aliquam ratione, impedit expedita sit beatae veniam earum quasi odio. Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit magni dicta alias consectetur quam, veniam quae autem ad animi aperiam? Assumenda repellat eius fugiat alias tenetur. Dolorum quis ducimus incidunt! Lorem ipsum dolor sit amet consectetur, adipisicing elit. Facere fugit nihil placeat earum voluptatem molestiae corporis repellat necessitatibus aspernatur cupiditate non nostrum expedita nisi, pariatur eius quasi. Maxime, veniam est.</p>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolorem voluptatem ex quod sed corrupti deleniti, sint, fuga asperiores illum animi commodi modi vel cum accusamus hic est obcaecati repudiandae nisi. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sunt quae debitis illo nihil sapiente unde asperiores totam natus delectus. Doloremque aliquam ratione, impedit expedita sit beatae veniam earum quasi odio. Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit magni dicta alias consectetur quam, veniam quae autem ad animi aperiam? Assumenda repellat eius fugiat alias tenetur. Dolorum quis ducimus incidunt! Lorem ipsum dolor sit amet consectetur, adipisicing elit. Facere fugit nihil placeat earum voluptatem molestiae corporis repellat necessitatibus aspernatur cupiditate non nostrum expedita nisi, pariatur eius quasi. Maxime, veniam est.</p>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolorem voluptatem ex quod sed corrupti deleniti, sint, fuga asperiores illum animi commodi modi vel cum accusamus hic est obcaecati repudiandae nisi. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sunt quae debitis illo nihil sapiente unde asperiores totam natus delectus. Doloremque aliquam ratione, impedit expedita sit beatae veniam earum quasi odio. Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit magni dicta alias consectetur quam, veniam quae autem ad animi aperiam? Assumenda repellat eius fugiat alias tenetur. Dolorum quis ducimus incidunt! Lorem ipsum dolor sit amet consectetur, adipisicing elit. Facere fugit nihil placeat earum voluptatem molestiae corporis repellat necessitatibus aspernatur cupiditate non nostrum expedita nisi, pariatur eius quasi. Maxime, veniam est.</p>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolorem voluptatem ex quod sed corrupti deleniti, sint, fuga asperiores illum animi commodi modi vel cum accusamus hic est obcaecati repudiandae nisi. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sunt quae debitis illo nihil sapiente unde asperiores totam natus delectus. Doloremque aliquam ratione, impedit expedita sit beatae veniam earum quasi odio. Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit magni dicta alias consectetur quam, veniam quae autem ad animi aperiam? Assumenda repellat eius fugiat alias tenetur. Dolorum quis ducimus incidunt! Lorem ipsum dolor sit amet consectetur, adipisicing elit. Facere fugit nihil placeat earum voluptatem molestiae corporis repellat necessitatibus aspernatur cupiditate non nostrum expedita nisi, pariatur eius quasi. Maxime, veniam est.</p>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolorem voluptatem ex quod sed corrupti deleniti, sint, fuga asperiores illum animi commodi modi vel cum accusamus hic est obcaecati repudiandae nisi. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sunt quae debitis illo nihil sapiente unde asperiores totam natus delectus. Doloremque aliquam ratione, impedit expedita sit beatae veniam earum quasi odio. Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit magni dicta alias consectetur quam, veniam quae autem ad animi aperiam? Assumenda repellat eius fugiat alias tenetur. Dolorum quis ducimus incidunt! Lorem ipsum dolor sit amet consectetur, adipisicing elit. Facere fugit nihil placeat earum voluptatem molestiae corporis repellat necessitatibus aspernatur cupiditate non nostrum expedita nisi, pariatur eius quasi. Maxime, veniam est.</p>
 </body>
 </html>

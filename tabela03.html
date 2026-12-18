@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabelas</title>
+    <style>
+        table{
+            border-collapse: collapse;
+            width: 500px;
+            text-align: center;
+            background-color: white;
+        }
+
+        td{
+            border: 1px solid black;
+            padding: 10px;
+        }
+        body{
+            background-color: lightgrey;
+        }
+    </style>
+</head>
+<H1>Mesclagem de células</H1>
+<body>
+    <table>
+        <tr>
+            <td colspan="2" style="background-color: yellow;">A</td>
+            
+            <td rowspan="3" style="background-color: yellowgreen;">C</td>
+        </tr>
+        <tr>
+            <td>D</td>
+            <td>E</td>
+            
+        </tr>
+        <tr>
+            <td>G</td>
+            <td rowspan="2" style="background-color: rebeccapurple;">H</td>
+            
+        </tr>
+        <tr>
+            <td>K</td>
+            
+            <td>M</td>
+        </tr>
+    </table>
+</body>
+</html>
