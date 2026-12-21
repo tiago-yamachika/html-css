@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navegando em iframe</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        iframe{
+            width: 95vw;
+            height: 200px;
+            border: 1px solid black;
+        }
+    </style>
+</head>
+<body>
+    <h1>Navegação com iframes</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab, illum sint quam in iure provident? Molestias facere quibusdam cupiditate animi aliquid beatae unde similique voluptates, assumenda deleniti sit laborum sequi?</p>
+
+    <ul>
+        <li><a href="paginas-extras/pag001.html" target="frame">Primeira página</a></li>
+        <li><a href="paginas-extras/pag002.html" target="frame">Segunda página</a></li>
+        <li><a href="paginas-extras/pag003.html" target="frame">Terceira página</a></li>
+    </ul>
+
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. In, atque beatae animi repellendus ex magnam eum quam odit minus dolor necessitatibus vel nesciunt quaerat aperiam aliquid quasi illum earum esse.</p>
+    
+    <iframe name="frame" srcdoc="<h1>Escolha uma das opções acima</h1><p>Essa opção te permite personalizar o espaço do iframe da maneira que preferir, editando como se fosse um html normal. Contudo, aqui nesse parâmetro, você deve configurar manualmente as tags, e o que normalmente viria entre aspas duplas, agora deve ficar entre aspas simples!</p><p>Dentro de iframe, ao invés de ter o parâmetro src, deve ter o parâmetro srcdoc!</p><img src='imagens/oni_full.png' height='200' width='200'>">
+        <p>Seu navegador não é compatível.</p>
+    </iframe>
+
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. In, atque beatae animi repellendus ex magnam eum quam odit minus dolor necessitatibus vel nesciunt quaerat aperiam aliquid quasi illum earum esse. Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor commodi, sunt illum ipsum atque ullam, obcaecati doloremque saepe tempore, distinctio laboriosam voluptas expedita! Placeat nobis in voluptatibus excepturi asperiores quasi!</p>
+</body>
+</html>
