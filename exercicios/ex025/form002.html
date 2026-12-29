@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms para senhas</title>
+</head>
+<body>
+    <form action="cadastro.php" method="post" autocomplete="on">
+        <p><label for="iusu">Nome de usuário:</label></p>
+        <input type="text" name="usu" id="iusu" required placeholder="usuário" minlength="5" maxlength="30" size="15" autocomplete="username">
+        <p><label for="isen">Senha:</label></p>
+        <input type="password" name="sen" id="isen" required placeholder="senha" minlength="8" autocomplete="current-password" size="5">
+<br>
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Limpar">
+    </form>
+</body>
+</html>
