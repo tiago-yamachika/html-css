@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        *{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+    </style>
+    <title>Formulários - Telefone e E-mail</title>
+</head>
+<body>
+    <h1>Entendendo as tags</h1>
+    <p>Para esses casos, são usadas as tags input do tipo tel e email. Em ambos os casos, é possível colocar o atributo autocomplete com o mesmo nome (email no caso) e várias opções para telefone (como nacional, código de área, só telefone...).</p>
+    <p>Para telefone, existem diversas configurações, inclusive de como você quer que os números sejam digitados. Na aula, vimos as 'RegEx', que são expressões regulares. Utilizamos 'pattern' para configurar como o telefone será digitado.</p>
+    <p>Exemplo a seguir:</p>
+    
+    <form action="cadastro.php" method="get">
+        <fieldset>
+            <legend>Dados pessoais:</legend>
+            <p>
+                <label for="inome">Nome:</label>
+                <input type="text" name="nome" id="inome" required autocomplete="name">
+            </p>
+            <p>
+                <label for="iemail">Email:</label>
+                <input type="email" name="email" id="iemail" required autocomplete="email">
+            </p>
+            <p>
+                <label for="itel">Telefone:</label>
+                <input type="tel" name="tel" id="itel" required autocomplete="tel" pattern="^\(\d{2}\)[0-9]{4,5}-\d{4}">
+            </p>
+        </fieldset>
+
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Limpar">
+    </form>
+</body>
+</html>
